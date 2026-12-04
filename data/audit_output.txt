@@ -1,0 +1,42 @@
+rows=304832
+server_count=304832
+columns=['OBJECTID', 'Employee_Name', 'Home_Business_Unit', 'Job_Class', 'Regular_Pay', 'Overtime_Pay', 'Supplemental_Pay', 'Longevity', 'Bonuses', 'Payouts', 'Other_Pay', 'Total_Pay', 'Fiscal_Year']
+NULLS OBJECTID=0 unique=304832
+NULLS Employee_Name=0 unique=106651
+NULLS Home_Business_Unit=31499 unique=1875
+NULLS Job_Class=0 unique=3348
+NULLS Regular_Pay=6679 unique=184302
+NULLS Overtime_Pay=172937 unique=87562
+NULLS Supplemental_Pay=159764 unique=52435
+NULLS Longevity=221513 unique=1137
+NULLS Bonuses=251273 unique=1854
+NULLS Payouts=254018 unique=18185
+NULLS Other_Pay=187569 unique=33092
+NULLS Total_Pay=1578 unique=259888
+NULLS Fiscal_Year=0 unique=11
+COUNTER Fiscal_Year: [('2024', 32238), ('2025', 32201), ('2023', 31260), ('2022', 29021), ('2021', 27636), ('2020', 27290), ('2017', 25602), ('2018', 25341), ('2019', 25231), ('2016', 25134), ('2015', 23878)]
+COUNTER Home_Business_Unit: [('nan', 31499), ('ADM Election Day & EarlyVoting', 13802), ('MNPS Day to Day Sub Area I', 7640), ('FIR USD Fire Operations', 6951), ('FIR GSD EMS Operations', 3526), ('MNPS Special Ed Bus Sub', 3307), ('MAC Head Start', 2575), ('MNPS Bus Drivers', 2463), ('ECC 911 Comm Sys Key Product', 2200), ('MNPS McGavock High', 2074), ('POL Training Recruits', 2009), ('MNPS Maintenance', 1810), ('MNPS Antioch High', 1766), ('PAR Comm Ctr Drop-in Activitie', 1753), ('MNPS Sub & Clerical Aides', 1705), ('MNPS Exceptional Education', 1701), ('ADM Election Day & EarlyVoting   ', 1645), ('MNPS John Overton High', 1622), ('POL Patrol South Sector Key', 1576), ('POL Patrol Hermitage Key', 1494), ('MNPS Cane Ridge High', 1493), ('MNPS Hunters Lane High', 1485), ('PW GSD Roadway Maintenance', 1463), ('POL School Cross Guard Key', 1461), ('MNPS ELL', 1438), ('POL Midtown Hills Precinct', 1295), ('POL Patrol North Sector Key', 1276), ('W&S Water Maint Key Day Crew', 1269), ('MNPS Hillsboro High', 1252), ('SHE Booking and Releasing', 1229), ('FIR GSD Fire Operations', 1228), ('POL Patrol Central Sector Key', 1176), ('POL East Sector Key', 1174), ('MNPS Hillwood High', 1167), ('POL Madison Precinct', 1141), ('POL Patrol West Sector Key', 1091), ('STC Administration', 1027), ('MNPS Cole Elementary', 1005), ('MNPS Stratford STEM Magnet HS', 974), ('PAR Wave Country Seasonal', 953), ('PAR Comm Recreation Seasonal', 948), ('MNPS Tusculum Elementary', 929), ('FIR USD Fire Operations    ', 915), ('SHE Offender Support Services', 914), ('MNPS Thurgood Marshall Middle', 909), ('MNPS Cane Ridge Elementary', 907), ('SHE Armed Security', 899), ('COU Admin', 897), ('MNPS Speech', 892), ('MNPS Apollo Middle', 876), ('HEA School Hea Gr CAH AllOther', 875), ('MNPS J E Moss Elementary', 873), ('MNPS McMurray Middle', 873), ('ASR Assessment', 872), ('MNPS Wright Middle', 870), ('SHE DDC Offender Management', 869), ('MNPS Haywood Elementary', 868), ('MNPS Gower Elementary', 862), ('CCC Admin', 855), ('MNPS Una Elementary', 850)]
+COUNTER Job_Class: [('Officer', 14976), ('Police Officer 2', 13436), ('SUBSTITUTE - TEACHER (CERT)', 5128), ('Fire Fighter 2', 4216), ('Para Pro Ex Ed', 4139), ('Substitute Teacher', 3798), ('Police Sergeant', 3581), ('Seasonal/Part-time/Temporary', 3183), ('TEACHER - EX ED', 2823), ('Teacher Ex Ed', 2643), ('Correctional Officer 2', 2612), ('DRIVER - BUS', 2427), ('Correctional Officer 1', 2393), ('Fire Engineer', 2218), ('Teacher Kindergarten', 2213), ('Driver Bus', 2181), ('Fire Captain', 2177), ('Teacher Grade 1', 2173), ('Teacher Grade 2', 2135), ('Teacher Grade 3', 2134), ('Maintenance & Repair Worker', 2081), ('PARA-PRO - EX ED', 1972), ('Teacher Grade 4', 1933), ('Asst Nutrition Services', 1858), ('Judge Operator', 1803), ('TEACHER - KINDERGARTEN', 1777), ('ASST - FOOD SVC', 1772), ('Cashier Nutrition Services', 1767), ('TEACHER - GRADE 1', 1727), ('Recreation Leader', 1726), ('TEACHER - GRADE 2', 1714), ('TEACHER - GRADE 3', 1657), ('Equipment Operator Senior', 1595), ('Paramedic 2', 1570), ('School Crossing Guard', 1546), ('Teacher Grade 5', 1541), ('TEACHER - GRADE 4', 1522), ('TEACHER - ENGLISH', 1492), ('Teacher English', 1469), ('TEACHER - MATH', 1433), ('Teacher Math', 1405), ('Police Officer Trainee', 1392), ('Teacher English Learner ES', 1371), ('Assoc Classroom', 1345), ('Secretary Clerk', 1329), ('CASHIER - FOOD SVC', 1300), ('Public Health Nurse 1', 1282), ('Asst School General', 1233), ('Admin Svcs Officer 3', 1232), ('Teacher Asst', 1199), ('Teacher English Learner Secondary', 1199), ('SUBSTITUTE - ED ASST', 1181), ('Emerg Medical Tech 2', 1175), ('Admin Svcs Mgr', 1164), ('Office Support Spec 2', 1160), ('MONITOR - SCHOOL BUS', 1154), ('Seasonal Worker 4', 1101), ('Admin Svcs Officer 4', 1098), ('Police Officer 1', 1090), ('Police Lieutenant', 1088)]
+COUNTER Bonuses raw: [('nan', 251273), (' -   ', 26838), ('1000.00', 9840), (' 1,090.00 ', 3351), ('500.00', 1542), ('300.00', 623), ('600.00', 500), ('900.00', 397), ('1000', 370), ('1200.00', 273), ('150.00', 216), ('5200', 203), ('3900', 166), ('2600', 136), ('1300.00', 130), ('120.00', 115), ('1300', 115), ('15.00', 102), ('1600.00', 98), (' 500.00 ', 89), ('75.00', 88), ('1500.00', 87), ('30.00', 84), ('5500', 83), ('240.00', 78), ('90.00', 78), ('225.00', 75), ('750.00', 70), (' 6,590.00 ', 70), ('250.00', 69)]
+Bonuses placeholder dash rows=26838 (string field; dash and blank are the no-bonus recording, parsed to null and contributing 0 to component sums)
+Bonuses numeric: nonnull=26721 null_or_unparseable=278111 sum=33383915.999999996 max=20000.0
+NEG Regular_Pay=19 ZERO Regular_Pay=32 MIN Regular_Pay=-4986.08 MAX Regular_Pay=362817.68000000005
+NEG Overtime_Pay=67 ZERO Overtime_Pay=19028 MIN Overtime_Pay=-2877.09 MAX Overtime_Pay=123690.01
+NEG Supplemental_Pay=119 ZERO Supplemental_Pay=16632 MIN Supplemental_Pay=-1800.0 MAX Supplemental_Pay=72042.48
+NEG Longevity=0 ZERO Longevity=25357 MIN Longevity=0.0 MAX Longevity=5512.14
+NEG Payouts=15 ZERO Payouts=28787 MIN Payouts=-936.36 MAX Payouts=84753.8
+NEG Other_Pay=69 ZERO Other_Pay=22572 MIN Other_Pay=-692.48 MAX Other_Pay=106424.21
+NEG Total_Pay=0 ZERO Total_Pay=0 MIN Total_Pay=0.01 MAX Total_Pay=376713.0
+NEG Bonuses_num=0 ZERO Bonuses_num=3 MIN Bonuses_num=0.0 MAX Bonuses_num=20000.0
+TOTAL_VS_COMPONENTS fill-null-as-0: exact_within_0.02=303250 mismatch=4 total_null=1578
+diff stats: mean=-0.008431183100650325 median=0.0 min=-1299.9599999999998 max=5.820766091346741e-11
+complete-case rows (all components non-null)=4294
+complete-case within_0.02=4294 mismatch=0
+duplicate name+year+unit+job rows=2946 groups=1444
+Home_Business_Unit distinct raw=1875 distinct stripped=1168 (trailing-space variants merge on strip; build_stats groups units stripped)
+distinct names=106651 distinct name+year=278944
+Fiscal_Year range=2015..2025 counts=Counter({'2024': 32238, '2025': 32201, '2023': 31260, '2022': 29021, '2021': 27636, '2020': 27290, '2017': 25602, '2018': 25341, '2019': 25231, '2016': 25134, '2015': 23878})
+rows Total_Pay null or zero: null=1578 zero=0 negative=0
+rows with any numeric pay null=275654
+BASIS: brief uses Total_Pay as recorded as denominator; component shares are component sums over Total_Pay sum for the same population. Null components are NOT imputed in build_stats except where audit fill0 test is reported; build_stats uses pandas sum (skipna) so a null component contributes nothing, equivalent to 0 for totals, and this is stated.
+AUDIT PASS

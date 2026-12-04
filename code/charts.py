@@ -1,0 +1,31 @@
+import json, matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+s=json.load(open("stats.json"))
+plt.rcParams.update({"font.size":9,"axes.titlesize":11})
+yrs=sorted(s["fiscal_years"].keys(), key=int)
+# 1: pay split by year (stacked shares)
+reg=[s["fiscal_years"][y]["regular_pct"] for y in yrs]; ot=[s["fiscal_years"][y]["overtime_pct"] for y in yrs]; sup=[s["fiscal_years"][y]["supplemental_pct"] for y in yrs]; rest=[round(100-r-o-u,2) for r,o,u in zip(reg,ot,sup)]
+fig,ax=plt.subplots(figsize=(9,4.2))
+ax.bar(yrs,reg,color="#374151",label="Regular"); ax.bar(yrs,ot,bottom=reg,color="#F59E0B",label="Overtime"); ax.bar(yrs,sup,bottom=[r+o for r,o in zip(reg,ot)],color="#0F766E",label="Supplemental"); ax.bar(yrs,rest,bottom=[r+o+u for r,o,u in zip(reg,ot,sup)],color="#9CA3AF",label="Longevity+Bonuses+Payouts+Other")
+ax.set_ylabel("Share of Total_Pay (%)"); ax.set_title("Pay split by fiscal year - shares of recorded Total_Pay"); ax.legend(fontsize=7,loc="lower left"); ax.set_ylim(88,100)
+fig.tight_layout(); fig.savefig("charts/chart_pay_split_by_year.png",dpi=150); plt.close(fig)
+# 2: overtime by year dollars
+fig,ax=plt.subplots(figsize=(9,4.2))
+ax.bar(yrs,[s["fiscal_years"][y]["overtime"]/1e6 for y in yrs],color="#F59E0B")
+ax.set_ylabel("Overtime pay ($ millions)"); ax.set_title("Overtime pay by fiscal year (FY2023: 1,578 no-total rows excluded)")
+for i,y in enumerate(yrs): ax.text(i, s["fiscal_years"][y]["overtime"]/1e6+0.8, f"{s['fiscal_years'][y]['overtime_pct']}%", ha="center", fontsize=7)
+fig.tight_layout(); fig.savefig("charts/chart_overtime_by_year.png",dpi=150); plt.close(fig)
+# 3: top units by overtime dollars
+top=list(reversed(s["top_units_by_overtime"][:8]))
+fig,ax=plt.subplots(figsize=(9,4.6))
+ax.barh([x["unit"][:38] for x in top],[x["overtime"]/1e6 for x in top],color="#0F766E")
+ax.set_xlabel("Overtime pay, FY2015-FY2025 pooled ($ millions)"); ax.set_title("Business units with the most overtime pay (unit as recorded, stripped)")
+fig.tight_layout(); fig.savefig("charts/chart_top_units_overtime.png",dpi=150); plt.close(fig)
+# 4: top job classes by overtime share (min 100 rows)
+top=list(reversed(s["top_job_classes_by_overtime_share_min100rows"][:8]))
+fig,ax=plt.subplots(figsize=(9,4.6))
+ax.barh([x["job_class"][:38] for x in top],[x["overtime_pct"] for x in top],color="#374151")
+ax.set_xlabel("Overtime as share of that job class's Total_Pay (%)"); ax.set_title("Job classes with the highest overtime share (100+ records, pooled)")
+fig.tight_layout(); fig.savefig("charts/chart_job_overtime_share.png",dpi=150); plt.close(fig)
+print("charts done")

@@ -1,0 +1,24 @@
+{
+ "checks": {
+  "rows": true,
+  "usable_rows": true,
+  "pooled_total": true,
+  "pooled_regular_pct": true,
+  "pooled_overtime_pct": true,
+  "fy2025_overtime_pct": true,
+  "fy2025_total": true,
+  "component_mismatch_rows": true,
+  "top_unit_overtime": true,
+  "null_total_all_2023": true
+ },
+ "PASS": true,
+ "rows": 304832,
+ "usable": 303254,
+ "pooled_total": 12487610257.45,
+ "fy2025_overtime_pct": 3.43,
+ "component_mismatch_rows": 4,
+ "top_unit": [
+  "FIR USD Fire Operations",
+  30466243.709999938
+ ]
+}
